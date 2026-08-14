@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/ahmedelshahat/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Open Graph Meta Tags -->
+  <title>Ahmed Mohamed El Shahat | Flutter Developer</title>
+  <meta name="title" content="Ahmed Mohamed El Shahat | Flutter Developer">
+  <meta name="description" content="Senior Flutter Developer portfolio showcasing Clean Architecture, BLoC/Cubit state management, responsive interfaces, REST APIs, Firebase, and AI-powered mobile products.">
+  <meta name="keywords" content="Ahmed Mohamed El Shahat, Flutter Developer, Mobile Engineer, Clean Architecture, BLoC, Cubit, Dart, Firebase, Android, iOS, Web">
+  <meta name="author" content="Ahmed Mohamed El Shahat">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Ahm3dmohamed">
+  <meta property="og:title" content="Ahmed Mohamed El Shahat | Flutter Developer">
+  <meta property="og:description" content="Explore enterprise Flutter projects, clean architecture engineering, and cross-platform mobile solutions by Ahmed Mohamed El Shahat.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Ahmed El Shahat Portfolio">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      background-color: #090d16;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      overflow-x: hidden;
+    }
+    .loading-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #00F2FE;
+    }
+    .spinner {
+      width: 48px;
+      height: 48px;
+      border: 4px solid rgba(0, 242, 254, 0.15);
+      border-top-color: #00F2FE;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="loading-container" id="loading">
+    <div class="spinner"></div>
+    <p style="margin-top: 16px; font-weight: 600; font-size: 14px; letter-spacing: 1px;">AHMED EL SHAHAT — FLUTTER PORTFOLIO</p>
+  </div>
+
+  <script>
+    window.addEventListener('load', function() {
+      var loading = document.getElementById('loading');
+      if (loading) {
+        setTimeout(function() {
+          loading.style.display = 'none';
+        }, 500);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
